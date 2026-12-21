@@ -2,7 +2,15 @@
 
 A chatbot that answers questions from your PDFs. It is built with LangGraph, Gemini 2.5 Flash and FAISS. It can also search the web, check stock prices and do calculations.
 
-<!-- Add a demo GIF here: ![Demo](docs/demo.gif) -->
+## Demo/Screenshots
+
+Asking questions about an uploaded PDF:
+
+![PDF chat](docs/pdf.png)
+
+Using tools (web search, stock price, calculator):
+
+![Tools](docs/tools.png)
 
 ## Features
 - Upload a PDF to a chat and ask questions about it
@@ -24,7 +32,7 @@ flowchart LR
     T -- PDF question --> I
 ```
 
-## Project structure
+## Structure
 ```
 app.py            Streamlit frontend
 backend/
